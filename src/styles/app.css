@@ -1,0 +1,75 @@
+*{
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url("/squared-paper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+button{
+   display: flex;
+   flex-direction: column;
+   align-items:center;
+   gap: 12px;
+   min-height:"100vh";
+   justify-content: center;
+   border: 1px solid #ccc;
+   padding: 8px;
+   border-radius: 8px;
+   border-color: #888;  
+}
+        
+input{
+   display: flex;
+   flex-direction: column;
+   align-items:center;
+   gap: 12px;
+   min-height:"100vh";
+   justify-content: center;
+   border: 1px solid #ccc;
+   padding: 8px;
+   border-radius: 8px;
+   border-color: #888;  
+}
+
+.key {
+  background: none;
+  border: none;
+  outline: none;
+  position: relative;
+  width: 40px;
+  height: 48px;
+  font-size: 30px;
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+  margin: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin: 2px;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  overflow: hidden;
+}
+
+.key .strike {
+  display: block;
+  position: absolute;
+  top: 80%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #2a2e35;
+  transform: rotate(-45deg) scaleX(0); 
+  transform-origin: left center;       
+  transition: transform 1.2s ease-out; 
+}
+
+.key:disabled .strike {
+  transform: rotate(-45deg) scaleX(1); 
+}
